@@ -105,6 +105,18 @@ body.has-dock .bottom footer { margin-top: 20px; }
 
 @media (prefers-reduced-motion: reduce) { .dock, .scrim, .bar-btn { transition: none; } }
 
+/* App tabs on the privacy page: stay at the top while reading, scroll sideways when there are more apps */
+.tabs { position: sticky; top: 0; z-index: 10; display:flex; gap: 8px; overflow-x: auto; scrollbar-width: none;
+  margin: 20px -20px 20px; padding: 10px 20px; background: var(--bg); }
+.tabs::-webkit-scrollbar { display: none; }
+.tabs a { flex: none; display:inline-flex; align-items:center; min-height: 44px; padding: 0 18px; border-radius: 999px;
+  border: 1px solid var(--line); color: var(--muted); font-size: 15px; font-weight: 600; }
+.tabs a:hover { border-color: var(--muted); text-decoration: none; }
+.tabs a[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+.tabs a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.app-policy { scroll-margin-top: 72px; }
+.app-policy[hidden] { display: none; }
+
 /* Policy */
 .doc h1 { font-size: 30px; line-height:1.3; margin: 0 0 6px; letter-spacing:-0.5px; }
 .doc h2 { font-size: 20px; margin: 40px 0 10px; }

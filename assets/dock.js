@@ -18,7 +18,7 @@
 
   var APPS = [
     { group: 'tide', name: 'Tide Launcher', icon: LAUNCHER_ICON,
-      en: 'A fast, tidy home screen', ko: '빠르고 단정한 홈 화면 런처' },
+      en: 'A clean home screen with one search bar for everything', ko: '검색칸 하나로 바로 찾는 깔끔한 홈 화면' },
     { group: 'tide', name: 'Tide Browser', icon: BROWSER_ICON,
       en: 'A light browser with translation and ad blocking', ko: '번역과 광고 차단을 갖춘 가벼운 브라우저' }
   ];
